@@ -1,5 +1,5 @@
 {
-  "generated": "2026-04-22T18:32:24+0800",
+  "generated": "2026-04-22T18:35:23+0800",
   "packages": {
     "robomotion.roundups": {
       "author": {
@@ -50,8 +50,8 @@
       "namespace": "Robomotion.Visionati",
       "path": "",
       "platforms": ["linux", "windows", "darwin"],
-      "version": "1.0.0",
-      "versions": ["1.0.0"]
+      "version": "1.0.1",
+      "versions": ["1.0.1", "1.0.0"]
     }
   }
 }
