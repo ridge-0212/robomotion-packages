@@ -1,5 +1,5 @@
 {
-  "generated": "2026-04-22T11:57:58+0800",
+  "generated": "2026-04-22T18:12:31+0800",
   "packages": {
     "robomotion.roundups": {
       "author": {
@@ -21,6 +21,33 @@
       "language": "Go",
       "name": "Roundups",
       "namespace": "Robomotion.Roundups",
+      "path": "",
+      "platforms": ["linux", "windows", "darwin"],
+      "version": "1.0.0",
+      "versions": ["1.0.0"]
+    },
+    "robomotion.visionati": {
+      "author": {
+        "email": "dev@robomotion.io",
+        "name": "Robomotion"
+      },
+      "categories": ["AI"],
+      "category": null,
+      "description": "AI-powered image and video analysis using the Visionati API",
+      "icon": "icon.png",
+      "keywords": [
+        "visionati", 
+        "ai", 
+        "image", 
+        "video", 
+        "analysis", 
+        "vision", 
+        "ocr", 
+        "nsfw"
+      ],
+      "language": "Go",
+      "name": "Visionati",
+      "namespace": "Robomotion.Visionati",
       "path": "",
       "platforms": ["linux", "windows", "darwin"],
       "version": "1.0.0",
