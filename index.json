@@ -1,0 +1,30 @@
+{
+  "generated": "2026-04-22T11:57:58+0800",
+  "packages": {
+    "robomotion.roundups": {
+      "author": {
+        "email": "dev@robomotion.io",
+        "name": "Robomotion"
+      },
+      "categories": ["AI"],
+      "category": null,
+      "description": "Generate AI-powered product roundup articles using the Roundups API",
+      "icon": "icon.png",
+      "keywords": [
+        "roundups", 
+        "ai", 
+        "content", 
+        "product", 
+        "roundup", 
+        "article"
+      ],
+      "language": "Go",
+      "name": "Roundups",
+      "namespace": "Robomotion.Roundups",
+      "path": "",
+      "platforms": ["linux", "windows", "darwin"],
+      "version": "1.0.0",
+      "versions": ["1.0.0"]
+    }
+  }
+}
