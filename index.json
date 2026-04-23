@@ -1,6 +1,33 @@
 {
-  "generated": "2026-04-22T18:35:23+0800",
+  "generated": "2026-04-23T15:18:00+0800",
   "packages": {
+    "robomotion.kie": {
+      "author": {
+        "email": "dev@robomotion.io",
+        "name": "Robomotion"
+      },
+      "categories": ["AI", "Media Generation"],
+      "category": null,
+      "description": "KIE.ai AI content generation platform - supports image, video, music generation via Suno, Runway, Kling, and 50+ AI models",
+      "icon": "icon.png",
+      "keywords": [
+        "ai",
+        "image",
+        "video",
+        "music",
+        "suno",
+        "kie",
+        "generation",
+        "media"
+      ],
+      "language": "Go",
+      "name": "KIE.ai",
+      "namespace": "Robomotion.KIE",
+      "path": "",
+      "platforms": ["linux", "windows", "darwin"],
+      "version": "1.0.0",
+      "versions": ["1.0.0"]
+    },
     "robomotion.roundups": {
       "author": {
         "email": "dev@robomotion.io",
@@ -11,11 +38,11 @@
       "description": "Generate AI-powered product roundup articles using the Roundups API",
       "icon": "icon.png",
       "keywords": [
-        "roundups", 
-        "ai", 
-        "content", 
-        "product", 
-        "roundup", 
+        "roundups",
+        "ai",
+        "content",
+        "product",
+        "roundup",
         "article"
       ],
       "language": "Go",
@@ -36,13 +63,13 @@
       "description": "AI-powered image and video analysis using the Visionati API",
       "icon": "icon.png",
       "keywords": [
-        "visionati", 
-        "ai", 
-        "image", 
-        "video", 
-        "analysis", 
-        "vision", 
-        "ocr", 
+        "visionati",
+        "ai",
+        "image",
+        "video",
+        "analysis",
+        "vision",
+        "ocr",
         "nsfw"
       ],
       "language": "Go",
