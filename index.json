@@ -1,5 +1,5 @@
 {
-  "generated": "2026-04-24T01:46:50+0800",
+  "generated": "2026-04-24T08:41:44+0800",
   "packages": {
     "robomotion.kie": {
       "author": {
@@ -11,13 +11,13 @@
       "description": "KIE.ai AI content generation platform - supports image, video, music generation via Suno, Runway, Kling, and 50+ AI models",
       "icon": "icon.png",
       "keywords": [
-        "ai",
-        "image",
-        "video",
-        "music",
-        "suno",
-        "kie",
-        "generation",
+        "ai", 
+        "image", 
+        "video", 
+        "music", 
+        "suno", 
+        "kie", 
+        "generation", 
         "media"
       ],
       "language": "Go",
@@ -38,13 +38,13 @@
       "description": "AI-powered content generation using the KIE AI Market API - image, video, audio, and chat models",
       "icon": "icon.png",
       "keywords": [
-        "kie-ai",
-        "ai",
-        "image",
-        "video",
-        "audio",
-        "chat",
-        "tts",
+        "kie-ai", 
+        "ai", 
+        "image", 
+        "video", 
+        "audio", 
+        "chat", 
+        "tts", 
         "generation"
       ],
       "language": "Go",
@@ -65,11 +65,11 @@
       "description": "Generate AI-powered product roundup articles using the Roundups API",
       "icon": "icon.png",
       "keywords": [
-        "roundups",
-        "ai",
-        "content",
-        "product",
-        "roundup",
+        "roundups", 
+        "ai", 
+        "content", 
+        "product", 
+        "roundup", 
         "article"
       ],
       "language": "Go",
@@ -90,13 +90,13 @@
       "description": "AI-powered image and video analysis using the Visionati API",
       "icon": "icon.png",
       "keywords": [
-        "visionati",
-        "ai",
-        "image",
-        "video",
-        "analysis",
-        "vision",
-        "ocr",
+        "visionati", 
+        "ai", 
+        "image", 
+        "video", 
+        "analysis", 
+        "vision", 
+        "ocr", 
         "nsfw"
       ],
       "language": "Go",
